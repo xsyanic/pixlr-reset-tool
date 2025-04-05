@@ -3,7 +3,9 @@ name: Purge jsDelivr Cache
 on:
   push:
     branches:
-      - main 
+      - main
+    paths:
+      - 'src/**' 
 
 jobs:
   purge:

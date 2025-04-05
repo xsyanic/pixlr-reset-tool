@@ -23,7 +23,7 @@ A bookmarklet tool that resets the daily usage limit on [Pixlr.com](https://pixl
 1. Copy the code below:
 
    ```js
-    javascript:(()=>{if(location.hostname.includes("pixlr.com")){fetch("https://raw.githubusercontent.com/xsyanic/pixlr-reset-tool/refs/heads/main/tool.js").then(r=>r.text()).then(t=>eval(t));}else{alert("This tool only works on Pixlr.com");}})();
+    javascript:(()=>{if(location.hostname.includes("pixlr.com")){fetch("https://cdn.jsdelivr.net/gh/xsyanic/pixlr-reset-tool@master/tool.js").then(r=>r.text()).then(t=>eval(t));}else{alert("This tool only works on Pixlr.com");}})();
    ```
    
 3. Create a new **bookmark** in your browser.  
@@ -36,7 +36,7 @@ A bookmarklet tool that resets the daily usage limit on [Pixlr.com](https://pixl
 
 Open your browser’s DevTools console and paste:
 ```js
-fetch("https://raw.githubusercontent.com/xsyanic/pixlr-reset-tool/refs/heads/main/tool.js")
+fetch("https://cdn.jsdelivr.net/gh/xsyanic/pixlr-reset-tool@master/tool.js")
   .then(r => r.text())
   .then(t => eval(t));
 ```

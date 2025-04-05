@@ -1,0 +1,14 @@
+name: Purge jsDelivr Cache
+
+on:
+  push:
+    branches:
+      - master 
+
+jobs:
+  purge:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Make purge request to jsDelivr
+        run: |
+          curl -X GET "https://purge.jsdelivr.net/gh/xsyanic/pixlr-reset-tool/"

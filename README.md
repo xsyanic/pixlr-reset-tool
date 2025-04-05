@@ -43,7 +43,9 @@ if(location.hostname.includes("pixlr.com")){const t=document.createElement("div"
 
 ## 🖼️ Screenshot
 
-![UI Preview](https://i.imgur.com/ObRZklE.png)
+![UI Preview](media/ss1.png)
+
+_UI Preview as-of V1.1 of the tool_
 
 ---
 

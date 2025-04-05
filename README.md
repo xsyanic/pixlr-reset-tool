@@ -1,18 +1,21 @@
-# 🧹 Pixlr Reset Tool
+# 🧹 Pixlr Reset Tool v1.1
 
-A bookmarklet tool that resets the daily usage limit on [Pixlr.com](https://pixlr.com) by clearing local user-specific settings.
+Bypass the daily usage limit on [Pixlr.com](https://pixlr.com) and work without interruptions — edit, save, and create freely.
 
-> ⚠️ For educational purposes only. Use responsibly.
+Compatible with all tools in the [Pixlr Suite](https://pixlr.com/suite/).
+
+> ⚠️ **For educational use only. Use responsibly.**
 
 ---
 
 ## 🔧 Features
 
-- 🔄 Resets Pixlr’s daily usage limit by clearing tracking data (`ddid`)
-- 🧭 Only runs on Pixlr.com — prevents accidental use elsewhere
-- 🧼 Simple and clean UI with reset, refresh, and close controls
-- 🗨️ Status messages let you know if the reset was successful or not
-
+- 🔄 **Usage Limit Reset:** Clears Pixlr’s tracking data (`ddid`) to reset your daily quota  
+- 🌐 **Pixlr-Only Activation:** Automatically runs only on Pixlr.com to prevent accidental use elsewhere
+- 🧼 **Minimal UI:** Includes reset, refresh, and close controls in a clean interface  
+- 💬 **Status Feedback:** Real-time messages let you know if the reset was successful  
+- 🚫 **Ad Remover (BETA):** Hides in-app ads for a cleaner workspace _(experimental feature)_  
+- 🔁 **Auto-Updates:** Always fetches the latest version of the script — no manual updating required  
 
 ---
 

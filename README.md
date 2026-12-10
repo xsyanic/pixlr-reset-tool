@@ -13,7 +13,7 @@ Compatible with all tools in the [Pixlr Suite](https://pixlr.com/suite/).
 1. Copy the code below:
 
    ```js
-    javascript:(()=>{if(!/(^|.)pixlr.com$/.test(location.hostname))return alert("Pixlr only!");fetch("https://cdn.jsdelivr.net/gh/xsyanic/pixlr-reset-tool@master/src/tool.js?t="+Date.now()).then(r=>r.text()).then(eval).catch(console.error)})();
+    javascript:(()=>{if(location.hostname.includes("pixlr.com"))fetch("https://cdn.jsdelivr.net/gh/xsyanic/pixlr-reset-tool@master/src/tool.js?t="+Date.now()).then(r=>r.text()).then(eval).catch(console.error);else alert("Pixlr only!")})();
    ```
    
 3. Create a new **bookmark** in your browser.  
@@ -24,7 +24,7 @@ Compatible with all tools in the [Pixlr Suite](https://pixlr.com/suite/).
 
 Open your browser’s DevTools console and paste:
 ```js
-if(/(^|\.)pixlr\.com$/.test(location.hostname))fetch("https://cdn.jsdelivr.net/gh/xsyanic/pixlr-reset-tool@master/src/tool.js?t="+Date.now()).then(r=>r.text()).then(eval).catch(console.error);else alert("Pixlr only!");
+if(location.hostname.includes("pixlr.com"))fetch("https://cdn.jsdelivr.net/gh/xsyanic/pixlr-reset-tool@master/src/tool.js?t="+Date.now()).then(r=>r.text()).then(eval).catch(console.error);else alert("Pixlr only!");
 ```
 
 ## Disclaimer

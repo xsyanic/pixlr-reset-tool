@@ -1,4 +1,4 @@
-# Pixlr Reset Tool v1.1
+# Pixlr Reset Tool
 
 Bypass the daily usage limit on [Pixlr.com](https://pixlr.com) and work without interruptions.
 
